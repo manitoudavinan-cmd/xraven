@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMINAL - CRYPTOS 2.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jsencrypt/3.3.2/jsencrypt.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="p-4 md:p-10">
+
+    <div class="scanline"></div>
+
+    <header class="text-center mb-10">
+        <h1 class="text-3xl font-bold tracking-tighter">> CRYPTOS_MAINFRAME_v2.0</h1>
+        <p class="text-green-900 text-[10px] tracking-[0.3em] mt-2">SECURE_SESSION_ACTIVE // ADMIN_ROOT</p>
+    </header>
+
+    <main class="max-w-4xl mx-auto space-y-6">
+        
+        <section class="v-card">
+            <h2 class="text-green-700 text-xs mb-4 font-bold uppercase underline">// RSA_KEY_GENERATION</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <textarea id="f_priv" rows="3" class="v-input text-[10px]" readonly placeholder="[CLE_PRIVEE_ABSENTE]"></textarea>
+                <textarea id="f_pub" rows="3" class="v-input text-[10px]" readonly placeholder="[CLE_PUBLIQUE_ABSENTE]"></textarea>
+            </div>
+            <button onclick="cmd_generate()" class="v-btn-main mt-4">INITIALISER LES CLÉS RSA</button>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <section class="v-card">
+                <h2 class="text-green-700 text-xs mb-4 font-bold uppercase underline">// DATA_INPUT_BUFFER</h2>
+                <textarea id="f_input" rows="4" class="v-input mb-4" placeholder="Entrez les données..."></textarea>
+                <div class="space-y-3">
+                    <button onclick="cmd_encrypt()" class="v-btn w-full">CHIFFRER (RSA)</button>
+                    <button onclick="cmd_decrypt()" class="v-btn-secondary w-full">DÉCHIFFRER (RSA)</button>
+                </div>
+            </section>
+
+            <section class="v-card flex flex-col justify-between">
+                <div>
+                    <h2 class="text-green-700 text-xs mb-4 font-bold uppercase underline">// INTEGRITY_SHA256</h2>
+                    <input type="text" id="f_hash" oninput="cmd_hash()" class="v-input" placeholder="Saisie pour hachage...">
+                </div>
+                <p class="text-[9px] text-green-900 uppercase italic mt-4">Monitoring integrity status...</p>
+            </section>
+        </div>
+
+        <div class="v-card border-green-500 border-2 shadow-[0_0_15px_rgba(34,197,94,0.1)]">
+            <h3 class="text-green-800 text-[10px] mb-2 font-bold uppercase">Console_Output:</h3>
+            <div id="f_out" class="text-green-400 break-all text-sm min-h-[60px] font-mono leading-relaxed">_Awaiting_Signal...</div>
+            <button onclick="cmd_copy()" class="mt-4 text-[10px] border border-green-700 px-2 py-1 hover:bg-green-500 hover:text-black transition">COPY_LOG</button>
+        </div>
+    </main>
+
+    <script src="javascript.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+body {
+    background-color: #050505;
+    color: #22c55e;
+    font-family: 'Fira Code', monospace;
+    overflow-x: hidden;
+}
+
+.v-card {
+    border: 1px solid #14532d;
+    background: #0a0a0a;
+    box-shadow: 4px 4px 0px #064e3b;
+    padding: 20px;
+}
+
+.v-input {
+    background: #000;
+    border: 1px solid #14532d;
+    color: #4ade80;
+    padding: 10px;
+    width: 100%;
+    outline: none;
+    font-size: 12px;
+}
+
+/* BOUTON INITIALISER (STYLE ORIGINAL) */
+.v-btn-main {
+    background: #14532d;
+    color: #ffffff;
+    border: 2px solid #22c55e;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.v-btn-main:hover {
+    background: #22c55e;
+    color: #000000;
+}
+
+.v-btn {
+    background: transparent;
+    color: #22c55e;
+    border: 1px solid #22c55e;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+.v-btn:hover {
+    background: #14532d;
+    color: #fff;
+}
+
+.v-btn-secondary {
+    border: 1px solid #14532d;
+    color: #14532d;
+    padding: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
+    background: transparent;
+}
+
+.scanline {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.1) 50%);
+    background-size: 100% 4px;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.2;
+}
